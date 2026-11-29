@@ -1,0 +1,268 @@
+/* Indigo Tango — readable small type overlay (29 Nov 2026)
+   Loaded last. Floors captions, chips, footer, form labels, and card copy.
+   Keeps the dark teal palette. Does not add public prices. */
+
+html body {
+  --readable-muted: #c5d8da;
+  --readable-kicker: #d0e4e6;
+  --readable-label: #e4eef2;
+  --readable-chip: #d4e4e8;
+}
+
+/* Kickers, eyebrows, section chips */
+html body .eyebrow,
+html body.teal-home .eyebrow,
+html body.teal-home .insight-card .eyebrow,
+html body .hero-kicker,
+html body .network-kicker,
+html body .services-kicker,
+html body .services-page .services-kicker,
+html body .insights-kicker,
+html body .library-heading .insights-kicker,
+html body .industries-kicker,
+html body .move-kicker,
+html body .contact-location-kicker,
+html body .document .contact-location-kicker,
+html body .founder-profile-kicker,
+html body .path-heading,
+html body .offer-top,
+html body .featured-label {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--readable-kicker);
+}
+
+html body.teal-home .eyebrow {
+  color: #b8d4d6;
+}
+
+/* Tool / system chips and tags */
+html body .path-tag,
+html body .offer-badge,
+html body .brain-sources > span,
+html body .insights-filters button,
+html body .insights-filters button > span,
+html body .tools-strip > div > span,
+html body.teal-home .tools-strip > div > span,
+html body .founder-profile-brand,
+html body .founder-profile-expertise,
+html body .industry-card > p:first-child,
+html body .move-cards article > p:first-child,
+html body.teal-home .move-grid article > p:first-child {
+  font-size: 12px;
+  color: var(--readable-chip);
+}
+
+html body .industry-card > p:first-child,
+html body .move-cards article > p:first-child,
+html body.teal-home .move-grid article > p:first-child {
+  color: #8eecf0;
+  letter-spacing: 0.1em;
+}
+
+/* Captions, footnotes, helper lines */
+html body .network-art-caption p,
+html body .network-coordinate,
+html body .network-pause,
+html body .network-hero-foot p,
+html body .network-hero-foot a,
+html body .scene-caption,
+html body .visual-note,
+html body .path-caption,
+html body .explorer-heading > p,
+html body .explorer-intro,
+html body .explorer-footnote,
+html body .flow-node p,
+html body .flow-index,
+html body .workflow-result,
+html body .brain-map-label,
+html body .brain-map-note,
+html body .brain-answer p,
+html body .hero-art-label p,
+html body .hero-proof p,
+html body .hero-bottomline p,
+html body .hero-bottomline > a,
+html body .tools-strip > p,
+html body.teal-home .tools-strip > p,
+html body .tools-marquee-heading p,
+html body.teal-home .tools-marquee-heading p,
+html body .tools-motion-toggle,
+html body .motion-toggle,
+html body .services-experience,
+html body .offer-duration,
+html body .offer-price small,
+html body .offer-price > span,
+html body .assessment-progress-head > span:first-child,
+html body .assessment-progress-text,
+html body .assessment-delivery,
+html body .insight-meta,
+html body .editorial-card .insight-meta,
+html body .insights-results,
+html body .library-end,
+html body .page-breadcrumb,
+html body .about-art-toggle,
+html body .merch-number,
+html body .preview-bar,
+html body.teal-home .preview-bar {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--readable-muted);
+}
+
+html body .network-coordinate {
+  font-size: 12px;
+}
+
+/* Feature, benefit, offer, and similar cards */
+html body .feature-card p,
+html body.teal-home .feature-card p,
+html body .benefit-card p,
+html body.teal-home .benefit-card p,
+html body .offer-description,
+html body .service-offer li,
+html body .services-outcome-grid p,
+html body .industry-card > p:last-child,
+html body .work-cards p,
+html body .move-cards p:last-child,
+html body .plan-copy,
+html body .price-context,
+html body .price-card li,
+html body .editorial-card > p,
+html body .featured-copy > p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--readable-muted);
+}
+
+html body .process-step p,
+html body.teal-home .process-step p,
+html body .faq-item p,
+html body.teal-home .faq-item p,
+html body .services-faq details p,
+html body .path-step p,
+html body .brain-capabilities p,
+html body .brain-usecases details p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--readable-muted);
+}
+
+/* Form labels and choice chips */
+html body .document label,
+html body .assessment-field label,
+html body .assessment-choices .check-label,
+html body .assessment-consent,
+html body .insights-search label,
+html body .form-note,
+html body .form-note p,
+html body .document .form-feedback,
+html body .assessment-form-intro p,
+html body .assessment-stage > p,
+html body .assessment-expect li p,
+html body .assessment-aside .assessment-direct {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--readable-label);
+}
+
+html body .assessment-choices .check-label {
+  font-size: 14px;
+  color: var(--readable-label);
+}
+
+/* Footer — legal, nav headings, conversation, back-to-top */
+html body .site-footer .footer-eyebrow,
+html body .site-footer .footer-nav-group h3,
+html body .site-footer .footer-legal p,
+html body .site-footer .footer-legal a,
+html body .site-footer .footer-backtop,
+html body .footer-bottom {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #c5d4de;
+}
+
+html body .site-footer .footer-conversation,
+html body .site-footer .footer-assessment-link,
+html body .footer-experience,
+html body .site-footer .footer-brand-block > p,
+html body .site-footer .footer-connect p,
+html body .site-footer .footer-connect .footer-phone {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #d0e0e6;
+}
+
+html body .site-footer nav.footer-navigation,
+html body .site-footer .footer-nav-group a,
+html body .site-footer .footer-connect .footer-email {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #dce8ee;
+}
+
+html body .footer-links,
+html body .footer-main p,
+html body .footer-main .text-link {
+  font-size: 14px;
+  color: #c5d4de;
+}
+
+/* Compact buttons and nav that were 8–11px */
+html body .button,
+html body .service-offer .button,
+html body .services-hero .button,
+html body .assessment-submit .button,
+html body .price-card .button,
+html body .hero-actions .button,
+html body .second-brain-heading .button,
+html body .network-primary,
+html body .network-secondary,
+html body .menu-toggle,
+html body.teal-home .menu-toggle {
+  font-size: 13px;
+}
+
+html body .workflow-tabs button {
+  font-size: 12px;
+}
+
+/* Keep mobile from shrinking the same copy back to 7–9px */
+@media (max-width: 600px) {
+  html body .eyebrow,
+  html body.teal-home .eyebrow,
+  html body .hero-kicker,
+  html body .network-kicker,
+  html body .services-page .services-kicker,
+  html body .path-heading,
+  html body .path-tag,
+  html body .offer-badge,
+  html body .offer-top,
+  html body .featured-label,
+  html body .site-footer .footer-eyebrow,
+  html body .site-footer .footer-nav-group h3,
+  html body .site-footer .footer-legal p,
+  html body .site-footer .footer-legal a,
+  html body .site-footer .footer-backtop,
+  html body .site-footer .footer-conversation {
+    font-size: 12px;
+  }
+
+  html body .feature-card p,
+  html body.teal-home .feature-card p,
+  html body .benefit-card p,
+  html body .offer-description,
+  html body .path-step p,
+  html body .flow-node p {
+    font-size: 15px;
+  }
+
+  html body .document label,
+  html body .assessment-field label,
+  html body .assessment-choices .check-label,
+  html body .button,
+  html body .service-offer .button,
+  html body .services-hero .button {
+    font-size: 14px;
+  }
+}
