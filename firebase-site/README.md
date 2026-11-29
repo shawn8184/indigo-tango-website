@@ -39,7 +39,7 @@ This backup does not configure automatic deployments, add Firebase credentials t
 
 ## Forms and external services
 
-Existing contact and assessment flows open Google Forms for final review and submission. Booking, Google Maps, and any other external integrations remain subject to their existing service configuration. No form was submitted during recovery.
+Intake overlay (Nov 2026): Assessment and Contact submit on-page. Delivery uses FormSubmit to `support@indigotango.us` until Shawn activates that email or swaps `INDIGO_INTAKE_ENDPOINT` in `app.js`. Booking, Google Maps, and other external integrations remain subject to their existing service configuration.
 
 ## Recovery coverage
 
