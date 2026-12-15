@@ -428,6 +428,10 @@
       "sha256": "9a2ac85b7c92167cba25874f5f827a76ff2b5bacf7b14ec0bd1b72b8e37214e5",
       "bytes": 3470
     },
+    "/assets/crm-salesforce-to-dynamics-cover.svg": {
+      "sha256": "25672f3cf5b600a60f4bf5c5fb03b3c7c2e3ef7351e9cf2195a09f08fbb23012",
+      "bytes": 4107
+    },
     "/assets/vendors/openai.svg": {
       "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
       "bytes": 1687
@@ -445,8 +449,8 @@
       "bytes": 8056
     },
     "/blog/index.html": {
-      "sha256": "2feb6561397a84e32cee4c17bb5b793ec3b6b2c5fba8b3955cc9375bb8a7519e",
-      "bytes": 12681
+      "sha256": "816c1d06102063b749fc8afad2f5cc81faeba98ed445197c86f1ca62446ee743",
+      "bytes": 13657
     },
     "/blog/missed-call-sms-recovery/index.html": {
       "sha256": "be89e2b922d7f3687f6d8e4682853bfeb95dddadad85eed244d98ac341f78512",
@@ -455,6 +459,10 @@
     "/blog/predictive-analytics-for-smarter-decisions/index.html": {
       "sha256": "dabb5d7d0ae8de2202bb0bb8c4d46e3160541e01c3972e7dc2b21d8b1fcca209",
       "bytes": 7550
+    },
+    "/blog/salesforce-to-dynamics-crm-migration/index.html": {
+      "sha256": "aa112babd34892af915cfbf38d2bfcce01dfbbe9f9c243bcd3723cefa0e98f41",
+      "bytes": 10087
     },
     "/blog/the-future-of-ai-driven-business-growth/index.html": {
       "sha256": "842d4de5321e4a3476933125c3bd7d6adcc4de99badaccb8286638a65f7266b7",
@@ -505,8 +513,8 @@
       "bytes": 7028
     },
     "/index.html": {
-      "sha256": "e0dad626eb8a260b0b993fb0d1b1691772ebe342a6fac85f391652c9120a36d4",
-      "bytes": 24868
+      "sha256": "ca95617cd0c1db5e717a44c5a322bd5620a946a563e6aaceed02e0289f89f26b",
+      "bytes": 25224
     },
     "/industries/index.html": {
       "sha256": "ec6eb29476ff9d03e10b2c81eedc4bf5e32dbf52a9b94d43d439195636219a7a",
@@ -645,8 +653,8 @@
       "bytes": 8873
     },
     "/sitemap.xml": {
-      "sha256": "5e593c9d13c725f291b1042c2bb844ec02f83796b644416224b6a66803550662",
-      "bytes": 2845
+      "sha256": "159bd2504feb98a1c699a395e4842ae62375f3b0d06630ee56052745eb6f0405",
+      "bytes": 2931
     },
     "/style.css": {
       "sha256": "7551870e859da2b73acfcc6a9fb1f7bc1b7e40b149ec412917ae06791451403a",
