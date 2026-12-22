@@ -5,8 +5,8 @@
   "version": "sites/indigo-tango-website/versions/e39e72658ebdd481",
   "files": {
     "/404.html": {
-      "sha256": "2c76327ae56bacdeed5592e5f0720963762f29a07dcc102acd9a12642d279f78",
-      "bytes": 4130
+      "sha256": "a62575c92dfa9a997f0dfbcca361be75cc425935b273bae1b1c9fbfa42187d1b",
+      "bytes": 4122
     },
     "/__/firebase/init.js": {
       "sha256": "360bdeb2a271bc31e8d57dcc33a80840e8a713575e35dcd2e32ea765925a6f14",
@@ -25,16 +25,16 @@
       "bytes": 937
     },
     "/about/index.html": {
-      "sha256": "e20399f1a538163e05dbb8d7826a407ca5a82e92030b55ddc33e6b013d2ba1ab",
-      "bytes": 73117
+      "sha256": "c8c4506aaf67748678f38b559e322c0c19889fa2c8bafc29cc8233196dfc6f55",
+      "bytes": 73128
     },
     "/app.js": {
-      "sha256": "7bdadfeae626f0b16894434cb59c62740b45c89c10585fb22ea475ff86708c8b",
+      "sha256": "f3ca827ae6434bd6db5a2128b00d58ceb90e9cc87c239b40ce4566ee1539f9bb",
       "bytes": 2967
     },
     "/assessment/index.html": {
-      "sha256": "4cf3a5802d70e186c48a3c10d7eae697aede178261bdf974ed48cdb8257d8946",
-      "bytes": 11891
+      "sha256": "aea22d20cc22ad1caedd1ffde02e321788d112f697a53d1561207b14acd7ca4d",
+      "bytes": 11912
     },
     "/assets/69cefd6df81149f75959a416_683e777ec0c6f28d9fef6c0d_icon-09.svg": {
       "sha256": "a05b84c599a6d1230d0c9d4c5ebe9d57ed8d979434fe809d17afde56f8745446",
@@ -437,35 +437,35 @@
       "bytes": 1687
     },
     "/blog/agency-client-reporting-automation/index.html": {
-      "sha256": "cb2fa334657b17a5a656351e766c3d8862ed80d48dd7b2a7b1684920bcc80930",
-      "bytes": 12150
+      "sha256": "6bdbe9d7be70b5fd4a029982ababcf9d50cd180fa4bda775583205708d0f6ac3",
+      "bytes": 12171
     },
     "/blog/automation-that-survives-real-operations/index.html": {
-      "sha256": "56df4469d82b9c16d61cbf604530ae132da8fdeeb92bbe8ab72b8c160bc2015b",
-      "bytes": 8705
+      "sha256": "867ce9c8e907790ef752b302964c3a8895537499213f4952517d9f3a73c55367",
+      "bytes": 8717
     },
     "/blog/how-ai-automation-transforms-everyday-workflows/index.html": {
-      "sha256": "fad004f34dee190a28382195e992c7156eb336081490ee469e99fbf332f40d6e",
-      "bytes": 8056
+      "sha256": "0095a5481fe87ed5329f6f584a4f9473feb7ee885066433f2538f3368cf270ad",
+      "bytes": 8032
     },
     "/blog/index.html": {
-      "sha256": "816c1d06102063b749fc8afad2f5cc81faeba98ed445197c86f1ca62446ee743",
-      "bytes": 13657
+      "sha256": "06d365ed2a32afcd71d956f945ba72e3cff62be6b7855237b036d05de2052cee",
+      "bytes": 13659
     },
     "/blog/missed-call-sms-recovery/index.html": {
-      "sha256": "be89e2b922d7f3687f6d8e4682853bfeb95dddadad85eed244d98ac341f78512",
-      "bytes": 10623
+      "sha256": "3c4ed8f1a9cc0738c3e4dda410fbf125b2cc5a837ba1513db5e1d7f2c39156e6",
+      "bytes": 10589
     },
     "/blog/predictive-analytics-for-smarter-decisions/index.html": {
-      "sha256": "dabb5d7d0ae8de2202bb0bb8c4d46e3160541e01c3972e7dc2b21d8b1fcca209",
-      "bytes": 7550
+      "sha256": "165f3fe90260708842a1672b4da9267999b871278ab118b0307aa9f95ec6742a",
+      "bytes": 7531
     },
     "/blog/salesforce-to-dynamics-crm-migration/index.html": {
-      "sha256": "aa112babd34892af915cfbf38d2bfcce01dfbbe9f9c243bcd3723cefa0e98f41",
-      "bytes": 10087
+      "sha256": "05d7088817cb550f39fd893cd9bf09bc7fa8ad7d75411148a7ed08b8e00f3505",
+      "bytes": 10091
     },
     "/blog/the-future-of-ai-driven-business-growth/index.html": {
-      "sha256": "842d4de5321e4a3476933125c3bd7d6adcc4de99badaccb8286638a65f7266b7",
+      "sha256": "84d31193b01322bd28227fa52ccf882bfa8f0692d817cb464aea84fe10d1d2ff",
       "bytes": 8051
     },
     "/contact-location.css": {
@@ -473,20 +473,20 @@
       "bytes": 2452
     },
     "/contact/index.html": {
-      "sha256": "9f4df0082aaed5aef85ab10d170cab1a7b75e56d13868e23e4c8932ada20f144",
-      "bytes": 7754
+      "sha256": "a789cef59bcbf634c5de0179e820b06d1dc9f47bc4021a7a519d7e8a134c3c06",
+      "bytes": 7828
     },
     "/engagements/index.html": {
-      "sha256": "6afddce64ad2b5d88a984004de53617724a32310d0b868eb974851e04a42534c",
-      "bytes": 12596
+      "sha256": "dfe3dcbfc4b8e02c716b1fb1076020d62ec2c724fe8ffa2a6e0cdd4d34c6ae9c",
+      "bytes": 12576
     },
     "/experience-layout-20261027.css": {
       "sha256": "fe544e5fde60e0f3b30f4e6ab65de9561ac1623e4d46c25ceb80a6a3cb919a7f",
       "bytes": 2975
     },
     "/faqs/index.html": {
-      "sha256": "b298279998b2dfbcd0acf66978f94ad6cbf853c8938088a44000bd7dfa41fe13",
-      "bytes": 7954
+      "sha256": "d6c57b0aed7b131562edbe92bf445d0fdbe85a82634984ef46e999b7cdc92f8b",
+      "bytes": 7960
     },
     "/footer.css": {
       "sha256": "4d4c5423e2c498fc14f244f9253efcfdea87db384521f763341168acf3f53bde",
@@ -513,12 +513,12 @@
       "bytes": 7028
     },
     "/index.html": {
-      "sha256": "a542d9b31b56269613c7ab80eec1a44d3bf12540171ddd2dfd1cd5a34e2419cf",
-      "bytes": 25275
+      "sha256": "69b79671ee4c471d5fbdb24c615e4de5bd76044bb673ce8a95e81088170bb247",
+      "bytes": 25279
     },
     "/industries/index.html": {
-      "sha256": "ec6eb29476ff9d03e10b2c81eedc4bf5e32dbf52a9b94d43d439195636219a7a",
-      "bytes": 9393
+      "sha256": "61583e8382f1144f39ca9e258e8e2255fa29d5d3e4d93ee2562e58bba8ace6ac",
+      "bytes": 8032
     },
     "/insights.css": {
       "sha256": "407573e94e3965d307863e3eef49e2504be9e645133bf591eb9adc7f9033b051",
@@ -529,92 +529,92 @@
       "bytes": 1702
     },
     "/integration/ai-executive-dashboard/index.html": {
-      "sha256": "9b1c865a6f74c810d5a482fba9673c9171f698f1e5899d8832da24f40bf55a17",
-      "bytes": 8385
+      "sha256": "0f1a9c91fd3bc9905157b3ea62b351d503fcc0d7dd8675c48a9fbd1108843eec",
+      "bytes": 5659
     },
     "/integration/ai-knowledge-portal/index.html": {
-      "sha256": "345184df1e7ea3f35984d07d625db6ae452cfe5d1cbd756d13b4e39d29f57a8d",
-      "bytes": 8360
+      "sha256": "17e1aa7e7edd4a2857175e6edb30918f2ccda4e5315e70090dfa89415c6dc5f1",
+      "bytes": 5641
     },
     "/integration/ai-request-processing/index.html": {
-      "sha256": "2eb958c0d9e386d15221305a5b6a2e3253f0b04a469ad9a3461e342103593edc",
-      "bytes": 6000
+      "sha256": "72dda558564467b8050c2fa8c4376c614ef6b74b83a80a68b60bcf382ad1121e",
+      "bytes": 5681
     },
     "/integration/ai-sales-assistant/index.html": {
-      "sha256": "b41b88ec203b6153331e654543a1a901e4829c064b5836354e3079ad3baf3524",
-      "bytes": 8441
+      "sha256": "a4d1cedb2aa58c8deefc7fa6388c513bb971ac7d80d7733dce4c057945f224f4",
+      "bytes": 5623
     },
     "/integration/ai-service-desk/index.html": {
-      "sha256": "603a94c5cab400916cc686a072e8662c7e000e84d49a62d56aaa1be183d917c8",
-      "bytes": 8404
+      "sha256": "d75fd2710e30e941df99ac47f13fc3d8d564599194cb16b0b3fcbef50ba137b8",
+      "bytes": 5639
     },
     "/integration/business-operations/index.html": {
-      "sha256": "41900ea24a1d9077a86c0b0a66b3a41708181e594b0a83c1a901735b07a9a0a7",
-      "bytes": 8374
+      "sha256": "5010adf3bbb14a79f28f4491f3b44a9c775d8a46c20335123d36e300f1222cc3",
+      "bytes": 5687
     },
     "/integration/construction/index.html": {
-      "sha256": "a764cb12006b5243696858565e23f71ea8eb62899503977ede2a28fa08a5754b",
-      "bytes": 8325
+      "sha256": "a6249d412dfb8cd9769ea90a144c8806fe31f9d9ce898909b888cf6b3063fd57",
+      "bytes": 5615
     },
     "/integration/crm-automation/index.html": {
-      "sha256": "94d28475c18df8268aeba26c29cdcf3c0ee1aac9cc65be225ad502a78096c32f",
-      "bytes": 8373
+      "sha256": "54dc7bb5ddb994b5f6f5cd5b408fc8e9cb6b0b55d4e5cf1f95c345fb43ad7e7b",
+      "bytes": 5617
     },
     "/integration/document-intelligence/index.html": {
-      "sha256": "b968830760743f26d42f37b64555f72c530b77c6ef346d4e9cb2803d9742b8ce",
-      "bytes": 8394
+      "sha256": "43bf9164a427b6ce41f1a587ab83c46bb5539a8bc682f5f1d4946f3aee6456e2",
+      "bytes": 5639
     },
     "/integration/healthcare-practices/index.html": {
-      "sha256": "d8cd67dd4d95359f601d0369349daa3e9c18624b7fb9d59f08e309eeef250865",
-      "bytes": 8363
+      "sha256": "fe625e45669a08f09406e2f0f907029567e14d73b873bcfe94fda83ebb8a62be",
+      "bytes": 5673
     },
     "/integration/invoice-processing/index.html": {
-      "sha256": "8d7c55bde5647da31135691d48e7c679967be2961542ae5a3a1dc3bca2168f31",
-      "bytes": 8343
+      "sha256": "470bfac02427fd93eb782a9b303269aa4a9cf60e255fcc82bab75ab5bbae210c",
+      "bytes": 5617
     },
     "/integration/manufacturing/index.html": {
-      "sha256": "0166a19b3a661b91d94201c01faa344e6417b8f61c2db0822acfce3b39c37d82",
-      "bytes": 8393
+      "sha256": "87802fa813895ede54db6652ec3df0768b54b961f02a6584acbcff341ae5a670",
+      "bytes": 5650
     },
     "/integration/professional-services/index.html": {
-      "sha256": "b3585e3332df18af553f06592c83c6de5c6e64432de6b4620ed683e24ae70c88",
-      "bytes": 8366
+      "sha256": "6e73459959028c094ab498be1b9d345385766b418d6ad27da7c5705e17474c06",
+      "bytes": 5663
     },
     "/integration/quote-generation/index.html": {
-      "sha256": "5562b9c58664dd253507b02a8a13fcd186f34b5774174d95060dc232518d052b",
-      "bytes": 8365
+      "sha256": "fdbd60a18310ceec4a10e1f5b5849c9042250966aa7c1f8162b4990251cf6c79",
+      "bytes": 5635
     },
     "/integration/service-organizations/index.html": {
-      "sha256": "14a7d06b7dac246135c057b55a6067a40bc3a977a5be34d9d81865a56b585ed0",
-      "bytes": 8352
+      "sha256": "d3c1be463633665e051bd93a56e027502da563d76857bd775fc622884eb1a6c2",
+      "bytes": 5669
     },
     "/integrations-category/business-operations/index.html": {
-      "sha256": "cec1cc0b66f368f322736ae6494f53b9a8d479e7cffab8fb6e54dd7044b5b87e",
-      "bytes": 6082
+      "sha256": "2ff32843283381c39789a26a4d090c165e764442d9f0bebd8e538a2745ae8837",
+      "bytes": 5216
     },
     "/integrations-category/construction/index.html": {
-      "sha256": "b0247506f39e03e2b050ae8194249e8237b200eddb3e7612ac4b90e22ddb10f3",
-      "bytes": 5825
+      "sha256": "f1233875ca58792eb42714131fe284901e0eabb575a871db730c91606d1e15be",
+      "bytes": 5130
     },
     "/integrations-category/healthcare/index.html": {
-      "sha256": "12eab60f529a21a0720309cf880ea3a995aa471ff989b5ce0919a7c0ad9b4e98",
-      "bytes": 5381
+      "sha256": "1d2b2b5d702ec3ee896bb4e1773f70cbf6fd256d96576e246813686993324b66",
+      "bytes": 5168
     },
     "/integrations-category/manufacturing/index.html": {
-      "sha256": "4988ac95e8e4fd03b93e32fe423d5d9a2d312713a10d43e7e8352471c1a0954b",
-      "bytes": 5379
+      "sha256": "37dee4b36c907cb92dd446f0d5108688e004f9716df2089715f06fb0f106c80d",
+      "bytes": 5142
     },
     "/integrations-category/professional-services/index.html": {
-      "sha256": "d47de7f8d7413929383ad9eb331c6888d36f43a4b00b02b365031d231a3fddca",
-      "bytes": 6094
+      "sha256": "6e8c54e5843ba25119b5e6ffbd2fb17d736f0610cb1f0e36bba636775ea3b985",
+      "bytes": 5178
     },
     "/integrations-category/service-organizations/index.html": {
-      "sha256": "8c13501c777831e334b6864e052babd7afbbb42bd9d9cad820df52dd96839823",
-      "bytes": 5614
+      "sha256": "450ca6a6e619e013a4de80653c504f939156c436a628e4fe3b556cff8c5a85aa",
+      "bytes": 5180
     },
     "/privacy-policy/index.html": {
-      "sha256": "5465fd5940f56aeac75ad8dc7872912e0b5644aa5953f1d94ec5409fb4f1b3e9",
-      "bytes": 6557
+      "sha256": "cece7ca5ee5f59221d1e53a672a974ff124413abb3a9ed33a3d1636f2d812eab",
+      "bytes": 6516
     },
     "/profile-photo-20261026-v2.css": {
       "sha256": "087b8627df81f2c41dbf471963078226077e653ed6888ef5be55cac6b5b29c33",
@@ -625,8 +625,8 @@
       "bytes": 67
     },
     "/schedule-assessment/index.html": {
-      "sha256": "e4cf7fe1b0bf5134d8d248461e4f513a69dd2cbc2abfad2caae4321ff60078e0",
-      "bytes": 6372
+      "sha256": "565b047ce34d924b412f7e56ef147ec49a3c17a32c2ff64debf2b7e699e842d9",
+      "bytes": 6357
     },
     "/services.css": {
       "sha256": "29df5f590fb8e402f407d6553603850035f4341a152a6b5172f0f071e9e36319",
@@ -637,20 +637,20 @@
       "bytes": 4907
     },
     "/services/index.html": {
-      "sha256": "5eb9d91ba8eb0e3bec2e2a70cb788cdfe2d6af1a1ff8626ca20bc50b0c5a8159",
-      "bytes": 23532
+      "sha256": "b68d6926e6494779058b6ee9f680b4b6a1d960bb5855eaea3f095eda9b58fe84",
+      "bytes": 23513
     },
     "/site-motion-20261026.css": {
       "sha256": "6dda11770b1d7792cfb868ad57a59c643eb30fdb48ae56deac44665812912dde",
       "bytes": 3558
     },
     "/site-motion-20261026.js": {
-      "sha256": "f0acd163e5c71d00eabb827496859a609f96a6f45998edaffb95071c4fd7efdd",
-      "bytes": 5024
+      "sha256": "ee58054c97a0d1fa72f6c6731a857c0ad0a1d824102258c4000c87af90e523a2",
+      "bytes": 5200
     },
     "/site-teal.css": {
-      "sha256": "8d7fc547c5d2d0d760dc6299b4f85d7c73a1afdb5b70cbbeb765cc85e5520b0c",
-      "bytes": 8873
+      "sha256": "e6521cee6ebe20293c63d8691d61d5fd1c332ac4aa39fed12e2236ae6fcc1be7",
+      "bytes": 9391
     },
     "/sitemap.xml": {
       "sha256": "159bd2504feb98a1c699a395e4842ae62375f3b0d06630ee56052745eb6f0405",

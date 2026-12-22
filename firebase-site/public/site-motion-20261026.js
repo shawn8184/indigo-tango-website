@@ -53,7 +53,12 @@
     accent.className = 'motion-heading-accent';
     accent.setAttribute('aria-hidden','true');
     for (let i=0; i<4; i++) accent.append(document.createElement('i'));
-    heading.after(accent);
+    if (heading.closest('.insights-intro')) {
+      const copy = heading.parentElement.querySelector(':scope > p');
+      (copy || heading).after(accent);
+    } else {
+      heading.after(accent);
+    }
     if (heading.getBoundingClientRect().top < innerHeight) {
       play(accent,[{opacity:.4,transform:'scaleX(.4)',transformOrigin:'left'},{opacity:1,transform:'scaleX(1)',transformOrigin:'left'}],{duration:650,easing:'ease-out'});
     }

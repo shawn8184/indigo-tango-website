@@ -41,7 +41,7 @@ document.querySelectorAll('.preview-form').forEach(form => {
     for (const [id, value] of Object.entries(entries)) if (value) url.searchParams.set('entry.' + id, value);
     const feedback = form.querySelector('.form-feedback');
     if (url.href.length > 14000) {
-      feedback.textContent = 'Your answers are too long for the review link. Please shorten the longer answers, or email swallis@indigotango.us. Your answers are still here and have not been sent.';
+      feedback.textContent = 'Your answers are too long for the review link. Please shorten the longer answers, or email support@indigotango.us. Your answers are still here and have not been sent.';
       feedback.tabIndex = -1;
       feedback.focus();
       return;
