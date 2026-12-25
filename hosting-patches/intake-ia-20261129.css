@@ -1,0 +1,20 @@
+/* Intake / IA overlay — 29 Nov 2026. No public dollar prices. */
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.form-feedback.is-success{color:#8df3f9}
+.form-feedback.is-error{color:#f3c1b8}
+.help-topics{margin:8px 0 28px;max-width:540px}
+.help-topics ul{margin:0;padding:0 0 0 1.15em;color:var(--muted,#b9c3cb)}
+.help-topics li{margin:0 0 8px;font-size:15px;line-height:1.5}
+.assessment-cta-panel{
+  background:var(--surface,#18222b);
+  border:1px solid var(--line,#35434f);
+  border-radius:22px;
+  padding:36px 32px;
+  max-width:520px;
+  align-self:center;
+}
+.assessment-cta-panel h3{margin:0 0 14px;font-size:28px}
+.assessment-cta-panel p{margin:0 0 24px;color:var(--muted,#b9c3cb);font-size:15px;line-height:1.7}
+.assessment-cta-panel .button{margin:0}
+.engagements-cta{margin:28px 0 10px}
+.document select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8df3f9 50%),linear-gradient(135deg,#8df3f9 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:42px}
